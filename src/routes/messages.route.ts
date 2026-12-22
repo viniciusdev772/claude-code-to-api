@@ -16,6 +16,7 @@ export async function createMessage(ctx: RequestContext, res: ServerResponse): P
     workspace: ctx.workspace,
     credential: ctx.credential,
     sessionRef: ctx.sessionRef,
+    signal: ctx.signal,
   };
   const id = messageId();
 

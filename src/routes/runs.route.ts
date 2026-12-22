@@ -15,6 +15,7 @@ export async function createRun(ctx: RequestContext, res: ServerResponse): Promi
     workspace: ctx.workspace,
     credential: ctx.credential,
     sessionRef: ctx.sessionRef,
+    signal: ctx.signal,
   };
 
   if (body.stream) {
